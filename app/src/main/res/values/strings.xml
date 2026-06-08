@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asistente Visual</string>
+    <string name="modo_objetos">Modo Detección de Objetos</string>
+    <string name="modo_ocr">Modo Lectura de Texto</string>
+    <string name="permiso_camara">Se necesita permiso de cámara para usar la aplicación</string>
+    <string name="objeto_detectado">Objeto detectado</string>
+    <string name="texto_detectado">Texto detectado</string>
+    <string name="apuntar_objeto">Apunta la cámara hacia un objeto</string>
+    <string name="apuntar_texto">Apunta la cámara hacia un texto</string>
+    <string name="gesto_ocr">Desliza a la izquierda para leer texto</string>
+    <string name="gesto_objetos">Desliza a la derecha para detectar objetos</string>
+    <string name="gesto_repetir">Toque largo para repetir</string>
+    <string name="desc_modo_actual">Modo actual</string>
+    <string name="desc_resultado">Resultado de la detección</string>
+    <string name="iniciando">Iniciando cámara…</string>
+</resources>

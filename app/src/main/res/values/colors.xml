@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_dark">#FF1A1A2E</color>
+    <color name="secondary_dark">#FF16213E</color>
+    <color name="accent_blue">#FF0F3460</color>
+    <color name="accent_cyan">#FF00D2FF</color>
+    <color name="accent_orange">#FFFF6B35</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0BEC5</color>
+    <color name="detection_green">#FF00E676</color>
+    <color name="overlay_bg">#E61A1A2E</color>
+</resources>
